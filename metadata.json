@@ -1,0 +1,6 @@
+{
+  "name": "J N Wooden Box",
+  "description": "Industrial wooden box manufacturer in Mira Road East, Mumbai specializing in custom wooden packing boxes, plywood boxes, heavy-duty crates, machinery packing boxes, and wooden pallets since 2008.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

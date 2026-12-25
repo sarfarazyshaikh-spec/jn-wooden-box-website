@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the sitemap URL below to match your final production domain
+Sitemap: https://jnwoodenbox.com/sitemap.xml
